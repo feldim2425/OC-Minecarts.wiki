@@ -2,7 +2,7 @@ This component is automatically added if you place a computer cart and it provid
 The component is called "computercart" in the component list.
 
 ####Lua functions:
-#####Control components:
+#####Minecart control functions:
 * `setBreak(enable:boolean):boolean, string` enables / disables the break and returns the new mode and a string if it failed.
 * `getBreak():boolean` returns true if the break is disabled.
 * `getEngineSpeed():number` returns the current speed of the engine.
