@@ -20,3 +20,9 @@ The component is called "computercart" in the component list.
 * `space([slot:number]):number` Get the remaining space in the specified slot, otherwise in the selected slot.
 * `compareTo(otherSlot:number):boolean` Compare the contents of the selected slot to the contents of the specified slot.
 * `transferTo(toSlot:number[,amount:number]):boolean` Move up to the specified amount of items from the selected slot into the specified slot.
+
+####Signals:
+* `inventory_changed():number` called when a item in the main inventory changed. args.: number:slotnumber.
+* `engine_failed():number` called when the engine shut down wihout calling setEngineSpeed(). For Example if there is not enougth energy left. args: number:enginspeed.
+* `track_state():boolean` called when the cart moved on a track or leaved a track. args.: boolean:onrail.
+* `network_rail():boolean` called when a netowrk rail connect or disconnect. args.: boolean:connected.
