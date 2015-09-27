@@ -12,6 +12,8 @@ The component is called "computercart" in the component list.
 * `setLightColor(color:number)` set the color of the light.(0xRRGGBB) example.: 0xFFFFFF(while) 0xFF0000(red)
 * `getLightColor():number` get the color of the light.
 * `rotate()` rotate the cart by 180 degrees
+* `onRail():boolen` Check if the cart is on a rail.
+* `hasNetworkRail():boolean` Check if the cart is connected to a network rail.
 
 #####Inventory functions:
 * `inventorySize():number` The size of this device's internal inventory.
