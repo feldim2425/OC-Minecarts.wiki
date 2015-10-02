@@ -14,6 +14,7 @@ The component is called "computercart" in the component list.
 * `rotate()` rotate the cart by 180 degrees
 * `onRail():boolen` Check if the cart is on a rail.
 * `hasNetworkRail():boolean` Check if the cart is connected to a network rail.
+* `isLocked():boolean` Check if the cart is locked on a track
 
 #####Inventory functions:
 * `inventorySize():number` The size of this device's internal inventory.
@@ -23,8 +24,17 @@ The component is called "computercart" in the component list.
 * `compareTo(otherSlot:number):boolean` Compare the contents of the selected slot to the contents of the specified slot.
 * `transferTo(toSlot:number[,amount:number]):boolean` Move up to the specified amount of items from the selected slot into the specified slot.
 
+#####Tank functions:
+* `tankCount():number` The number of tanks installed in the device.
+* `selectTank([index:number]):number` Select a tank and/or get the number of the currently selected tank.
+* `tankLevel([index:number]):number` Get the fluid amount in the specified or selected tank.
+* `tankSpace([index:number]):number` Get the remaining fluid capacity in the specified or selected tank.
+* `compareFluidTo(index:number):boolean` Compares the fluids in the selected and the specified tank. Returns true if equal.
+* `transferFluidTo(index:number[, count:number=1000]):boolean` Move the specified amount of fluid from the selected tank into the specified tank.
+
 ####Signals:
 * `inventory_changed():number` called when a item in the main inventory changed. args.: number:slotnumber.
 * `engine_failed():number` called when the engine shut down wihout calling setEngineSpeed(). For Example if there is not enougth energy left. args: number:enginspeed.
 * `track_state():boolean` called when the cart moved on a track or leaved a track. args.: boolean:onrail.
 * `network_rail():boolean` called when a netowrk rail connects or disconnects. args.: boolean:connected.
+* `cart_lockdown():boolean` called when the cart gets locked/rekeased on/from a Railcraft track. args.: boolean:locked
