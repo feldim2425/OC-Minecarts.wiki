@@ -23,6 +23,8 @@ The component is called "computercart" in the component list.
 * `space([slot:number]):number` Get the remaining space in the specified slot, otherwise in the selected slot.
 * `compareTo(otherSlot:number):boolean` Compare the contents of the selected slot to the contents of the specified slot.
 * `transferTo(toSlot:number[,amount:number]):boolean` Move up to the specified amount of items from the selected slot into the specified slot.
+* `drop(side:number[, count:number=64]):boolean -- Drops items from the selected slot towards the specified side.`
+* `suck(side:number[, count:number=64]):boolean -- Suck up items from the specified side.`
 
 #####Tank functions:
 * `tankCount():number` The number of tanks installed in the device.
@@ -31,6 +33,11 @@ The component is called "computercart" in the component list.
 * `tankSpace([index:number]):number` Get the remaining fluid capacity in the specified or selected tank.
 * `compareFluidTo(index:number):boolean` Compares the fluids in the selected and the specified tank. Returns true if equal.
 * `transferFluidTo(index:number[, count:number=1000]):boolean` Move the specified amount of fluid from the selected tank into the specified tank.
+* `compareFluid(side:number):boolean -- Compare the fluid in the selected tank with the fluid on the specified side. Returns true if equal.`
+* `drain(side:number[, amount:number=1000]):boolean, number or string -- Drains the specified amount of fluid from the specified side. Returns the amount drained, or an error message.`
+* `fill(side:number[, amount:number=1000]):boolean, number of string -- Eject the specified amount of fluid to the specified side. Returns the amount ejected or an error message.`
+
+**NOTE:** The computer cart can not place or take fluids. This function will be useless because fluids destroy rails.
 
 ####Signals:
 * `inventory_changed():number` called when a item in the main inventory changed. args.: number:slotnumber.
