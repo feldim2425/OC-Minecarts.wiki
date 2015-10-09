@@ -44,4 +44,4 @@ The component is called "computercart" in the component list.
 * `engine_failed():number` called when the engine shut down wihout calling setEngineSpeed(). For Example if there is not enougth energy left. args: number:enginspeed.
 * `track_state():boolean` called when the cart moved on a track or leaved a track. args.: boolean:onrail.
 * `network_rail():boolean` called when a netowrk rail connects or disconnects. args.: boolean:connected.
-* `cart_lockdown():boolean` called when the cart gets locked/rekeased on/from a Railcraft track. args.: boolean:locked
+* `cart_lockdown():boolean` called when the cart gets locked/released on/from a Railcraft track. args.: boolean:locked
