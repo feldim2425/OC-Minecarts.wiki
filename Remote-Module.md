@@ -1,4 +1,4 @@
-The remote module allows you to controll compatible Locomotives (from Railcraft) in a range of 4 blocks.
+The remote module allows you to control compatible Locomotives (from Railcraft) in a range of 4 blocks.
 Simply right-click the item on the locomotive to install the module.
 
 The module reacts on network messages. In the standart configuration it listen on port 2 and response on port 1 with a broadcast.
