@@ -37,7 +37,7 @@ The component is called "computercart" in the component list.
 * `drain(side:number[, amount:number=1000]):boolean, number or string` Drains the specified amount of fluid from the specified side. Returns the amount drained, or an error message.
 * `fill(side:number[, amount:number=1000]):boolean, number or string` Eject the specified amount of fluid to the specified side. Returns the amount ejected or an error message.
 
-**NOTE:** The computer cart can not place or take fluids. This function will be useless because fluids destroy rails.
+**NOTE:** The computer cart can not place or take fluid blocks. This function will be useless because fluids destroy rails.
 
 ####Signals:
 * `inventory_changed():number` called when a item in the main inventory changed. args.: number:slotnumber.
