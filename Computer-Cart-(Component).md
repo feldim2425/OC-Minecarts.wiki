@@ -2,9 +2,9 @@ This component is automatically added if you place a computer cart and it provid
 The component is called "computercart" in the component list.
 
 ####Lua functions:
-#####Minecart control functions:
-* `setBreak(enable:boolean):boolean, string` enables / disables the break and returns the new mode and a string if it failed.
-* `getBreak():boolean` returns true if the break is enabled.
+#####Minecart control methods:
+* `setBrake(enable:boolean):boolean, string` enables / disables the brake and returns the new mode and a string if it failed.
+* `getBrake():boolean` returns true if the brake is enabled.
 * `getEngineSpeed():number` returns the current speed of the engine.
 * `getCartSpeed():number` returns the current speed of the cart.
 * `setEngineSpeed(speed:number):number` set the speed of the engine 0.0 is off, returns the new speed.
@@ -16,7 +16,7 @@ The component is called "computercart" in the component list.
 * `hasNetworkRail():boolean` Check if the cart is connected to a network rail.
 * `isLocked():boolean` Check if the cart is locked on a track
 
-#####Inventory functions:
+#####Inventory methods:
 * `inventorySize():number` The size of this device's internal inventory.
 * `select([slot:number]):number` Get the currently selected slot; set the selected slot if specified.
 * `count([slot:number]):number` Get the number of items in the specified slot, otherwise in the selected slot.
@@ -26,7 +26,7 @@ The component is called "computercart" in the component list.
 * `drop(side:number[, count:number=64]):boolean` Drops items from the selected slot towards the specified side.
 * `suck(side:number[, count:number=64]):boolean` Suck up items from the specified side.
 
-#####Tank functions:
+#####Tank methods:
 * `tankCount():number` The number of tanks installed in the device.
 * `selectTank([index:number]):number` Select a tank and/or get the number of the currently selected tank.
 * `tankLevel([index:number]):number` Get the fluid amount in the specified or selected tank.
@@ -37,9 +37,9 @@ The component is called "computercart" in the component list.
 * `drain(side:number[, amount:number=1000]):boolean, number or string` Drains the specified amount of fluid from the specified side. Returns the amount drained, or an error message.
 * `fill(side:number[, amount:number=1000]):boolean, number or string` Eject the specified amount of fluid to the specified side. Returns the amount ejected or an error message.
 
-**NOTE:** The computer cart can not place or take fluid blocks. This function will be useless because fluids destroy rails.
+**NOTE:** The computer cart can not place or take fluid blocks. This function would be useless because fluids destroy rails.
 
-####Signals:
+####Signals/Events:
 * `inventory_changed():number` called when a item in the main inventory changed. args.: number:slotnumber.
 * `engine_failed():number` called when the engine shut down wihout calling setEngineSpeed(). For Example if there is not enougth energy left. args: number:enginspeed.
 * `track_state():boolean` called when the cart moved on a track or leaved a track. args.: boolean:onrail.
