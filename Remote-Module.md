@@ -22,7 +22,7 @@ The "::" indicates that you want to authenticate with a password. If there is no
 `doc([function name or "-t":sting]):string`   Returns:
 *  The documentation of the given command
 *  A serialized table with all commands
-*  (if arg1 is "-t") A compressed serialized table with all commands (no '\n' or space)
+*  ~~(if arg1 is "-t") A compressed serialized table with all commands (no '\n' or space)~~ (removed, is now default)
 
 `response_port([port:number]):number` sets the response port and returns the new port. -1 to response on the same port as the last recieved message
 
